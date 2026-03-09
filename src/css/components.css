@@ -1,0 +1,165 @@
+/* ===============================================================
+                        PATIENT GRID
+  ===============================================================*/
+.grid-container {
+  .patient-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+
+    tbody tr:hover {
+      background-color: var(--color-background-hover);
+    }
+
+    td,
+    th {
+      border: 1px solid #595959;
+      text-align: left;
+      padding: 0.5rem;
+    }
+
+    /* tr:nth-child(even) {
+      background-color: var(--color-background-hover);
+    } */
+  }
+}
+
+/* ===============================================================
+                        PATIENT SEARCH
+===============================================================*/
+.search-container {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  input {
+    flex: 1 1 auto;
+    max-width: 300px;
+  }
+}
+
+/* ===============================================================
+                        PATIENT DIALOG
+  ===============================================================*/
+.dialog-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .dialog-content {
+    display: block;
+    width: 80%;
+    height: 80%;
+    background-color: var(--color-background);
+    border-radius: 8px;
+    padding: 1.5rem;
+
+    #dialog-title {
+      text-align: center;
+    }
+
+    .dialog-inner-wrapper {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      gap: 4rem;
+
+      .patient-form {
+        width: 300px;
+        margin: 0 auto;
+        flex: 1 1 auto;
+
+        label {
+          display: block;
+          width: 100%;
+          margin: 1rem 0 0.25rem;
+          font-weight: 500;
+          text-align: left;
+        }
+
+        .static-info {
+          margin: 1rem 0 0.25rem;
+        }
+
+        input,
+        select {
+          display: block;
+          width: 100%;
+          padding: 0.5rem;
+          border-radius: 4px;
+          font-size: 1rem;
+        }
+
+        .dialog-actions {
+          margin-top: 2rem;
+
+          button {
+            margin-right: 1rem;
+          }
+        }
+      }
+
+      .parameters-grid-wrapper {
+        flex: 1 1 auto;
+        height: 80%;
+
+        > h3 {
+          margin-bottom: 1rem;
+        }
+
+        .parameters-table {
+          display: block;
+          margin: 0 auto;
+          height: 100%;
+          overflow-y: auto;
+          border-collapse: collapse;
+
+          thead {
+            text-align: left;
+            position: sticky;
+            top: 0;
+            background-color: var(--color-background);
+          }
+
+          tbody tr:hover {
+            background-color: var(--color-background-hover);
+          }
+
+          td,
+          th {
+            text-align: left;
+            padding: 0.5rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* ===============================================================
+                        PATIENT GRID
+===============================================================*/
+.patient-table-row {
+  cursor: pointer;
+}
+
+.patient-table-row:hover {
+  background-color: var(--color-background-hover);
+}
+
+.alarm-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--color-red);
+  font-size: 1.5rem;
+}
